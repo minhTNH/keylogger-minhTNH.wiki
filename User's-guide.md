@@ -30,7 +30,8 @@ https://www.google.com/settings/security/lesssecureapps
 
 Run these command at the folder you store the source files
    >pip install pyinstaller
-   >pyinstaller -w -F python_code.py
+
+   >pyinstaller -w -F keylogger.py
 
 -w: remove the opening of command prompt
 -F: the executable is a single file
