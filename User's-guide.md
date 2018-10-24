@@ -22,6 +22,7 @@ SVR_MAIL = 'smtp.gmail.com:587'  #Server mail. Here I use gmail
 **Troubleshooting:**
 
 - SMTPAuthenticationError when sending mail using gmail:
+
 Sign in the gmail account that you use in the program, click the link below, and press the Turn On toggle button:
 https://www.google.com/settings/security/lesssecureapps
 
@@ -33,8 +34,10 @@ Run these command at the folder you store the source files
 
    >pyinstaller -w -F keylogger.py
 
--w: remove the opening of command prompt.
+-w: remove the opening of command prompt
+
 -F: the executable is a single file
+
 Now grab the exec file in the **dist** folder and enjoy it!
 
 Thanks,
