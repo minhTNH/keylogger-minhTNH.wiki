@@ -13,9 +13,9 @@ My keylogger is still in process. Now it can do some stuffs:
 
 I wrote 2 keyloggers, they both can do the stuffs above, they are different from how to auto-run when PC starts up:
 
-keylogger.py - It requires **normal rights**, it will create its shortcut into Startup folder. A user can **detect it easily**, and it does **not harm** the system.
+- keylogger.py - It requires **normal rights**, it will create its shortcut into Startup folder. A user can **detect it easily**, and it does **not harm** the system.
 
-keylogger_admin.py - It requires **administrator rights**, it will insert a value into registry system. It is **hard to detect**, but you should be cautious about using it. Using it improperly can **damage the target's system**.
+- keylogger_admin.py - It requires **administrator rights**, it will insert a value into registry system. It is **hard to detect**, but you should be cautious about using it. Using it improperly can **damage the target's system**.
 
 Notice: you have to make the standalone executable file of this program so that it can work well.
 See User's guide on your right-hand
