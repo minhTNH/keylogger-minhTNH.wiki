@@ -33,7 +33,7 @@ Run these command at the folder you store the source files
 
    >pyinstaller -w -F keylogger.py
 
--w: remove the opening of command prompt
+-w: remove the opening of command prompt.
 -F: the executable is a single file
 Now grab the exec file in the **dist** folder and enjoy it!
 
