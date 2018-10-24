@@ -7,7 +7,7 @@ How to delete it:
    1. Open task Manager, check background process and find "keylogger.exe", end this task.
    2. Remove the shortcut in "C:\Users\{username}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
    3. Remove the program as "C:\Users\{username}\IamnotKeylogger\keylogger.exe"
-
+---------------------------------------------------------------
 2. **keylogger_admin.py**
 
 **Note**: If you are not aware of what you do with this code, please do not use it. This code can harm the system if you use improperly. I take no responsibility for what you done.
