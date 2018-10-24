@@ -13,3 +13,6 @@ My keylogger is still in process. Now it can do some stuffs:
 
 Notice: you have to make the standalone executable file of this program so that it can work well.
 See User's guide on your right-hand
+
+Thank you,
+Minh Nguyen
