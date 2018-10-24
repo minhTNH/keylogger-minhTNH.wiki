@@ -1,11 +1,6 @@
 Welcome to the keylogger-minhTNH wiki!
 
 
-**DISCLAIMER**
-
-This program is for research/learning purpose only. The author takes no responsibility for any one chooses to use the source files. By using this program, you accept that you are **agreeing to use the program at your own risk.**
-
-
 **Some variables in the source you should notice:**
 
 TO_EMAIL = 'youremail@gmail.com' #Change to your email
@@ -26,6 +21,7 @@ SVR_MAIL = 'smtp.gmail.com:587'  #Server mail. Here I use gmail
 Sign in the gmail account that you use in the program, click the link below, and press the Turn On toggle button:
 https://www.google.com/settings/security/lesssecureapps
 
+- Windows Defender may lock this program, I will research this problem someday. Now you have to open Defender and allow it.
 
 **Creating the stand-alone executable:**
 
