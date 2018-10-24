@@ -21,7 +21,7 @@ SVR_MAIL = 'smtp.gmail.com:587'  #Server mail. Here I use gmail
 Sign in the gmail account that you use in the program, click the link below, and press the Turn On toggle button:
 https://www.google.com/settings/security/lesssecureapps
 
-- Windows Defender may lock this program, I will research this problem someday. Now you have to open Defender and allow it.
+- Windows Defender may block this program, I will research this problem someday. Now you have to open Windows Defender and allow it.
 
 **Creating the stand-alone executable:**
 
