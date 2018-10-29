@@ -1,4 +1,4 @@
-**1. keylogger.py**
+**1. keylogger_normal.py**
 
 First time you run this code, it will create its shortcut into "C:\Users\{username}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" . At the same time, the program will copy itself to "C:\Users\{username}\IamnotKeylogger\keylogger.exe" and hide this folder. It also creates keylog-year-month-day.txt here. The keylog is sent periodically to a specific email that you add in the code, and the keylog is removed.
 
