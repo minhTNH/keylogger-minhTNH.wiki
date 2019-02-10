@@ -21,7 +21,7 @@ First time you run this code, it will insert a value to registry editor. Besides
    3. Unhide the folder and remove the program as "C:\Users\{username}\IamnotKeylogger\keylogger.exe"
 
 ---------------------------------------------------------------
-**2. keylogger_bypass_uac.py**
+**3. keylogger_bypass_uac.py**
 
 **Note**: If you are not aware of what you do with this code, please do not use it. This code can harm the system if you use improperly. I take no responsibility for what you done.
 
